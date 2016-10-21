@@ -32,3 +32,6 @@ Players.h includes
 
 glof_clubs.h includes
 #include "Globals.h"
+
+graphics.h includes
+#include "Globals.h"
