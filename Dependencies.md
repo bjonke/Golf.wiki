@@ -7,3 +7,6 @@ FMain.h includes
 Functions.cpp includes
 #include "Functions.h"
 //#include "skjut.h"
+
+Functions.h includes
+#include "skjut.h"
