@@ -55,3 +55,6 @@ playerinput.h includes
 skjut.cpp includes
 #include "skjut.h"
 //#include "funktioner.h"
+
+skjut.h includes
+#include "Globals.h"
