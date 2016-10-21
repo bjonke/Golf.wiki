@@ -13,3 +13,13 @@ Functions.h includes
 
 Globals.cpp includes
 #include "Globals.h"
+
+Globals.h includes
+// Should be removed as it isnt used
+#include "SDL_mixer.h"
+
+#include "SDL.h"
+
+// Remove this to
+#pragma once
+#include "sound.h"
