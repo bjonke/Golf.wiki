@@ -47,3 +47,7 @@ main.cpp includes
 
 playerinput.cpp includes
 #include "playerinput.h"
+
+playerinput.h includes
+#include "Functions.h"
+#include "Players.h"
