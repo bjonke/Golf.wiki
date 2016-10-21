@@ -10,3 +10,6 @@ Functions.cpp includes
 
 Functions.h includes
 #include "skjut.h"
+
+Globals.cpp includes
+#include "Globals.h"
