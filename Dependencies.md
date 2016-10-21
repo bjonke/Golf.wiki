@@ -44,3 +44,6 @@ main.cpp includes
 #include "FMain.h"
 #include "map_loader.h"
 #include "golf_club.h"
+
+playerinput.cpp includes
+#include "playerinput.h"
