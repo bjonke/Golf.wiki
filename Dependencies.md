@@ -51,3 +51,7 @@ playerinput.cpp includes
 playerinput.h includes
 #include "Functions.h"
 #include "Players.h"
+
+skjut.cpp includes
+#include "skjut.h"
+//#include "funktioner.h"
