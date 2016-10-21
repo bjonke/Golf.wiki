@@ -26,3 +26,6 @@ Globals.h includes
 
 Players.cpp includes
 #include "Players.h"
+
+Players.h includes
+#include "Functions.h"
