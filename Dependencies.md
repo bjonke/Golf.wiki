@@ -35,3 +35,12 @@ glof_clubs.h includes
 
 graphics.h includes
 #include "Globals.h"
+
+main.cpp includes
+//#include "skjut.h"
+//#include "funktioner.h"
+//#include "playerinput.h"
+#include "SDL_functions.h"
+#include "FMain.h"
+#include "map_loader.h"
+#include "golf_club.h"
