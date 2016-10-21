@@ -29,3 +29,6 @@ Players.cpp includes
 
 Players.h includes
 #include "Functions.h"
+
+glof_clubs.h includes
+#include "Globals.h"
